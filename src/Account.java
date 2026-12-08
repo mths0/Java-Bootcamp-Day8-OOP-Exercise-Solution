@@ -20,7 +20,7 @@ public class Account {
         return id;
     }
 
-    private void setId(String id) {
+    public void setId(String id) {
         this.id = id;
     }
 
@@ -28,7 +28,7 @@ public class Account {
         return name;
     }
 
-    private void setName(String name) {
+    public void setName(String name) {
         this.name = name;
     }
 
@@ -36,7 +36,7 @@ public class Account {
         return balance;
     }
 
-    private void setBalance(int balance) {
+    public void setBalance(int balance) {
         this.balance = balance;
     }
 

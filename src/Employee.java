@@ -30,7 +30,7 @@ public class Employee {
         return id;
     }
 
-    private void setId(String id) {
+    public void setId(String id) {
         this.id = id;
     }
 
@@ -38,7 +38,7 @@ public class Employee {
         return name;
     }
 
-    private void setName(String name) {
+    public void setName(String name) {
         this.name = name;
     }
 
@@ -46,7 +46,7 @@ public class Employee {
         return salary;
     }
 
-    private void setSalary(int salary) {
+    public void setSalary(int salary) {
         this.salary = salary;
     }
 
